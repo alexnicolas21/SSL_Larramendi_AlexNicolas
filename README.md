@@ -1,0 +1,1 @@
+En este repositorio se guardan los tps de la cursa de Sintaxis y Semantica de Lenguajes a lo largo de la cursada.

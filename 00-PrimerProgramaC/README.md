@@ -1,0 +1,1 @@
+En este TP0 se desarrollara un programa en C, el primer desarrollo de la cursada.
